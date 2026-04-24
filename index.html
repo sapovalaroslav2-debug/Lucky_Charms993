@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky Charms Institut</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<div id="sidebar" class="sidebar">
+  <h2 class="menu-title">Menu</h2>
+  <a onclick="navigate('home')">Home</a>
+  <a onclick="navigate('linguistik')">Linguistik</a>
+  <a onclick="navigate('sprachen')">Sprachenlernen</a>
+  <a onclick="navigate('denken')">Sprache und Denken</a>
+  <a onclick="navigate('gesellschaft')">Sprache und Gesellschaft</a>
+  <a onclick="navigate('technologie')">Sprache und Technologie</a>
+</div>
+
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="content">
+
+<section id="home" class="active hero">
+<img src="logo.png" class="logo">
+<h1>Lucky Charms – Institut für Sprachen und Denken</h1>
+<p>Lucky Charms ist ein modernes Sprachinstitut, in dem Sprache nicht nur als Kommunikationsmittel, sondern auch als System von Denken, Kultur und Technologie verstanden wird.</p>
+<p>Im SprachLab lernen die Studierenden die Struktur, Bedeutung und Verwendung von Sprache und entwickeln gleichzeitig kommunikative Fähigkeiten in verschiedenen Sprachen.</p>
+</section>
+
+<section id="linguistik" class="card">
+<h2>Linguistik</h2>
+<ul>
+<li>Phonetik</li>
+<li>Morphologie</li>
+<li>Syntax</li>
+<li>Semantik</li>
+<li>Pragmatik</li>
+<li>Vergleichende Linguistik</li>
+</ul>
+</section>
+
+<section id="sprachen" class="card">
+<h2>Sprachenlernen</h2>
+<ul>
+<li>Deutsch, Englisch, Spanisch, Japanisch, Russisch</li>
+<li>Aussprache und Lesen</li>
+<li>Grammatik</li>
+<li>Konversation</li>
+<li>Hörverständnis</li>
+<li>Schreiben</li>
+</ul>
+</section>
+
+<section id="denken" class="card">
+<h2>Sprache und Denken</h2>
+<ul>
+<li>Sprache und Wahrnehmung</li>
+<li>Mehrsprachigkeit</li>
+<li>Emotionen</li>
+<li>Kreativität</li>
+</ul>
+</section>
+
+<section id="gesellschaft" class="card">
+<h2>Sprache und Gesellschaft</h2>
+<ul>
+<li>Dialekte</li>
+<li>Kultur</li>
+<li>Medien</li>
+<li>Interkulturelle Kommunikation</li>
+</ul>
+</section>
+
+<section id="technologie" class="card">
+<h2>Sprache und Technologie</h2>
+<ul>
+<li>Künstliche Intelligenz</li>
+<li>Übersetzung</li>
+<li>Spracherkennung</li>
+<li>Digitale Zukunft</li>
+</ul>
+</section>
+
+<footer>
+<p>📧 luckycharmshf@gmail.com</p>
+<p>Mo–Do: 8:35–15:00 | Fr: 8:35–14:00</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
